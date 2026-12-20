@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 20, 2:12 PM EST",
+ "updated": "Sun Dec 20, 6:18 PM EST",
  "aircraft": [
   {
    "tail": "N936AM",
@@ -38,19 +38,100 @@
   {
    "tail": "N577XW",
    "icao24": "a76a8c",
-   "status": "last_seen",
-   "track": [],
-   "lat": 39.1955,
-   "lon": -77.9775,
-   "airport": {
-    "code": "61VA",
-    "name": "High View Farm Airport",
-    "lat": 39.2354,
-    "lon": -78.0119,
-    "km": 5.3
+   "status": "airborne",
+   "track": [
+    [
+     39.3891,
+     -77.3884
+    ],
+    [
+     39.3826,
+     -77.3861
+    ],
+    [
+     39.377,
+     -77.3826
+    ],
+    [
+     39.3717,
+     -77.3774
+    ],
+    [
+     39.3676,
+     -77.3718
+    ],
+    [
+     39.3638,
+     -77.3644
+    ],
+    [
+     39.3611,
+     -77.3566
+    ],
+    [
+     39.3596,
+     -77.348
+    ],
+    [
+     39.3593,
+     -77.3389
+    ],
+    [
+     39.3602,
+     -77.3297
+    ],
+    [
+     39.3621,
+     -77.3209
+    ],
+    [
+     39.3642,
+     -77.314
+    ],
+    [
+     39.3693,
+     -77.2989
+    ],
+    [
+     39.3723,
+     -77.2898
+    ],
+    [
+     39.3775,
+     -77.2727
+    ],
+    [
+     39.3823,
+     -77.2557
+    ],
+    [
+     39.3845,
+     -77.2465
+    ],
+    [
+     39.3858,
+     -77.2372
+    ],
+    [
+     39.3859,
+     -77.2315
+    ]
+   ],
+   "last_contact": 1797808700,
+   "lon": -77.2295,
+   "lat": 39.3859,
+   "alt_ft": 4975,
+   "on_ground": false,
+   "speed_kt": 263,
+   "heading": 92.61,
+   "origin": {
+    "code": "FDK",
+    "name": "Frederick Municipal Airport",
+    "lat": 39.4176,
+    "lon": -77.3743,
+    "km": 3.4
    },
-   "seen": "Fri 2:37 PM",
-   "was_airborne": true
+   "departed": "Sun 6:16 PM"
   },
   {
    "tail": "N560PA",
@@ -106,19 +187,22 @@
   {
    "tail": "N156RE",
    "icao24": "a0e1f5",
-   "status": "last_seen",
+   "status": "on_ground",
    "track": [],
-   "lat": 33.8461,
-   "lon": -81.1608,
+   "last_contact": 1797808689,
+   "lon": -80.5175,
+   "lat": 34.0623,
+   "alt_ft": null,
+   "on_ground": true,
+   "speed_kt": 248,
+   "heading": 256.47,
    "airport": {
-    "code": "SC13",
-    "name": "Darden Airport",
-    "lat": 33.8407,
-    "lon": -81.1857,
-    "km": 2.4
-   },
-   "seen": "Fri 2:37 PM",
-   "was_airborne": true
+    "code": "SC44",
+    "name": "El Porvenir Airpark",
+    "lat": 34.1288,
+    "lon": -80.5473,
+    "km": 7.9
+   }
   }
  ]
 }
